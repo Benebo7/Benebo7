@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="107" height="20" role="img" aria-label="Builder Center">
+  <title>Builder Center</title>
+  <rect width="107" height="20" fill="#ff9900"/>
+  <g transform="translate(5.875 3) scale(0.02734375)">
+    <path fill="#fff" d="M257 163c-49 2-170 16-170 118 0 110 138 114 184 43 6 10 35 38 45 47l57-56S341 289 341 261V114C341 89 316 32 229 32 141 32 94 87 94 136l74 7c16-50 54-50 54-50 41-.1 36 30 36 69zm0 87c0 80-84 68-84 17 0-47 50-57 84-58v41zm136 164c-8 10-70 67-174 67S34 408 10 379c-7-8 1-11 6-8C88 415 203 488 388 401c8-4 13 2 6 12zm40 2c-6 16-16 27-21 31-6 4-10 3-6-4s19-46 13-55c-6-8-37-4-48-3-11 1-13 2-14-.3-2-6 22-16 38-18 16-2 41-.8 46 6 4 5 0 27-6 43z"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="110">
+    <text x="625" y="140" textLength="790" transform="scale(.1)">Builder Center</text>
+  </g>
+</svg>
