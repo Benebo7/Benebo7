@@ -8,12 +8,10 @@ Building resilient Python backends, cloud-native infrastructure, and observabili
 ---
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white"><img alt="GitHub" src="https://cdn.simpleicons.org/github/black" width="20" height="20" valign="middle"></picture> Open Source Contributions
-Active contributor to the cloud-native and open-source ecosystem:
 
-- **[Krkn (CNCF Sandbox)](https://github.com/krkn-chaos/krkn)** — Chaos engineering tool for Kubernetes clusters.
-  
-- **[SurfSense](https://github.com/MODSetter/SurfSense)** — Open-source personal knowledge and web curation agent.
-  
+- **[Krkn (CNCF)](https://github.com/krkn-chaos/krkn)** — **Dedicated Contributor** · Chaos engineering tool for Kubernetes and OpenShift clusters (`MAINTAINERS.md` / `krkn-chaos/community`).
+
+*Previously contributed to **[SurfSense](https://github.com/MODSetter/SurfSense)** (Jul–Aug 2026) — FastAPI, security & Docker.*
 
 👉 *[Browse all my Open Source Pull Requests](https://github.com/search?q=author%3ABenebo7+type%3Apr&type=pullrequests)*
 
@@ -22,6 +20,6 @@ Active contributor to the cloud-native and open-source ecosystem:
 ### 🛠️ Technical Stack
 
 - **Languages:** Python, SQL, C, Bash
-- **Cloud & DevOps:** Docker, Kubernetes, Linux, GitHub Actions (CI/CD), Nginx, AWS (Foundations)
+- **Cloud & DevOps:** Docker, Docker Swarm, Kubernetes, Linux, GitHub Actions (CI/CD), Nginx, AWS (Foundations)
 - **Observability & Chaos:** Prometheus, Grafana, Krkn, Metrics & Alerting
 - **Backend & Data:** FastAPI, SQLModel / SQLAlchemy, Celery, PostgreSQL, Redis, Alembic, Pytest
