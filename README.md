@@ -1,4 +1,4 @@
-**Devops & Backend Engineer** | Information Systems @ **UFF** (Universidade Federal Fluminense)  
+**DevOps & Backend Engineer** | Information Systems @ **UFF** (Universidade Federal Fluminense)  
 Building resilient Python backends, cloud-native infrastructure, and observability pipelines.
 
 [![LinkedIn](./badges/linkedin.svg)](https://www.linkedin.com/in/bento-florido/)
